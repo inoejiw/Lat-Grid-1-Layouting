@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    padding: 0;
+    text-transform: uppercase;
+    font-size: 20px;
+    color: aliceblue;
+    text-align: center;
+}
+
+.container {
+    width: 1000px;
+    border: 1px solid black;
+    padding: 5px;
+    margin: auto;
+    display: grid;
+    grid-template-areas: "header header"
+                         "aside main"
+                         "nav main"
+                         "footer footer";
+    grid-template-columns: 1fr 1.5fr;
+    grid-template-rows: 1fr 1fr 1.5fr;
+}
+
+header {
+    grid-area: header;
+    background-color: yellowgreen;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+aside {
+    grid-area: aside;
+    background-color: springgreen;
+    padding: 100px 0;
+}
+
+nav {
+    grid-area: nav;
+    background-color: brown;
+    padding: 140px 0;
+}
+
+main {
+    grid-area: main;
+    background-color: sienna;
+    padding: 175px 0;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+footer {
+    grid-area: footer;
+    width: 100%;
+    padding: 10px 0;
+    background-color: tomato;
+}
+
